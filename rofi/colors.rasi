@@ -1,0 +1,11 @@
+* {
+    background:           #16130b;
+    background-alt:       #4c4639;
+    foreground:           #eae1d4;
+    selected:             #e5c36c;
+    selected-foreground:  #3e2e00;
+    border-color:         #e5c36c;
+    urgent:               #ffb4ab;
+    urgent-foreground:    #690005;
+    muted:                #989080;
+}

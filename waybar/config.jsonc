@@ -1,0 +1,43 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin-top": 12,
+  "spacing": 10,
+  "modules-center": ["clock", "hyprland/workspaces", "pulseaudio"],
+
+  "clock": {
+    "interval": 60,
+    "format": "{:%I:%M %p}",
+    "tooltip": false,
+  },
+
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "format-icons": {
+      "active": "",
+      "default": "",
+    },
+    "persistent-workspaces": {
+      "*": 5,
+    },
+  },
+
+  "pulseaudio": {
+    "format": "{volume}% {icon}",
+    "format-bluetooth": "{volume}% {icon}",
+    "format-muted": "Muted ",
+    "format-icons": {
+      "headphone": "",
+      "hands-free": "",
+      "headset": "",
+      "phone": "",
+      "phone-muted": "",
+      "portable": "",
+      "car": "",
+      "default": ["", "", ""],
+    },
+    "scroll-step": 1,
+    "on-click": "pavucontrol",
+    "ignored-sinks": ["Easy Effects Sink"],
+  },
+}

@@ -1,0 +1,42 @@
+[config]
+reload_gtk_theme = true
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar-colors.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/hyprland-colors.conf'
+output_path = '~/.config/hypr/colors.conf'
+post_hook = 'bash ~/.config/hypr/scripts/apply-colors.sh'
+
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/colors.conf'
+post_hook = 'pkill -USR1 kitty'
+
+[templates.rofi]
+input_path  = '~/.config/matugen/templates/rofi-colors.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.mako]
+input_path = '~/.config/matugen/templates/mako-colors.ini'
+output_path = '~/.config/mako/colors.ini'
+post_hook = 'makoctl reload'
+
+[templates.gtk]
+input_path  = '~/.config/matugen/templates/gtk-colors.css'
+output_path = '~/.config/gtk-4.0/gtk-matugen.css'
+
+[templates.gtk3]
+input_path  = '~/.config/matugen/templates/gtk-colors.css'
+output_path = '~/.config/gtk-3.0/gtk-matugen.css'
+
+[templates.hyprlock]
+input_path = "/home/em0/.config/matugen/templates/hyprlock-colors.conf"
+output_path = "/home/em0/.config/hypr/hyprlock-colors.conf"
+
+[templates.wlogout]
+input_path = '~/.config/matugen/templates/wlogout-colors.css'
+output_path = '~/.cache/matugen/wlogout-colors.css'
